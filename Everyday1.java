@@ -1,3 +1,4 @@
+//to calculate for leap year
 import java.util.Scanner;
 public class LeapYearChecker{
 public static void main (String[]args){
