@@ -1,3 +1,4 @@
+//to get alphabet
 public class Everyday{
 public static void main(String[]args){
 
